@@ -7,7 +7,7 @@
 
 <!-- Profile Photo -->
 <div align="center">
-  <img src="./nerdmecha-profile-10.png" alt="Profile Photo" width="200">
+  <img src="./nerdmecha-profile-10.png" alt="Profile Photo" width="150">
 </div>
 
 <h3 align="center">Profile Info</h3>
