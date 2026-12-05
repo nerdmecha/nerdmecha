@@ -1,4 +1,15 @@
-![header](./nerdmecha-github-header.png)
+<!-- Header -->
+<div align="center">
+  <img src="./nerdmecha-github-header.png" alt="Header" width="100%">
+</div>
+
+<br/>
+
+<!-- Profile Photo -->
+<div align="center">
+  <img src="./nerdmecha-profile-10.png" alt="Profile Photo" width="200">
+</div>
+
 <h3 align="center">Profile Info</h3>
 <div align="center">
   <!-- Basic -->
