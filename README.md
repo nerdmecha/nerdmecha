@@ -1,6 +1,6 @@
 <!-- Header -->
 <div align="center">
-  <img src="./nerdmecha-github-header.png" alt="Header" width="100%">
+  <img src="./nerdmecha-github-codeberg-header.png" alt="Header" width="100%">
 </div>
 
 <br/>
