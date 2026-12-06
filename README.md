@@ -18,7 +18,7 @@
     <p alt="info-borned"><b>🎂 Borned in 1999.02.02 Male</b></p>
     <!-- Stats -->
     <img src="https://github-stats-extended.vercel.app/api?username=nerdmecha&theme=blue">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=nerdmecha&theme=light_github">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=nerdmecha&layout=donut&theme=light_github" height="195">
     <br/>
     <hr>
     <!-- Contact -->
