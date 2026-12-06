@@ -17,8 +17,8 @@
     <p alt="info-location"><b>🧭 Location Seoul 🇰🇷</b></p>
     <p alt="info-borned"><b>🎂 Borned in 1999.02.02 Male</b></p>
     <!-- Stats -->
-    <img height="200" src="https://github-stats-extended.vercel.app/api?username=nerdmecha&theme=blue">
-    <img height="200" src="https://github-stats-extended.vercel.app/api/top-langs?username=nerdmecha&layout=compact&theme=light_github">
+    <img src="https://github-stats-extended.vercel.app/api?username=nerdmecha&theme=blue">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=nerdmecha&theme=light_github">
     <br/>
     <hr>
     <!-- Contact -->
