@@ -16,6 +16,11 @@
     <p alt="info-nickname"><b>🏷️ Nickname nerdmecha</b></p>
     <p alt="info-location"><b>🧭 Location Seoul 🇰🇷</b></p>
     <p alt="info-borned"><b>🎂 Borned in 1999.02.02 Male</b></p>
+    <!-- Stats -->
+    <img height="200"src="https://github-stats-extended.vercel.app/api?username=nerdmecha&theme=blue">
+    <img height="200" src="https://github-stats-extended.vercel.app/api/top-langs?username=nerdmecha&layout=compact&theme=light_github">
+    <br/>
+    <hr>
     <!-- Contact -->
     <a href="https://www.facebook.com/nerdmecha"><img alt="Static Badge" src="https://img.shields.io/badge/Jonghun%20Kim-blue?logo=facebook"></a>
     <a href="https://x.com/shininggrail"><img alt="Static Badge" src="https://img.shields.io/badge/shininggrail-black?logo=X"></a>
